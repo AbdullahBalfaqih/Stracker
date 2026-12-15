@@ -12,7 +12,7 @@ jobs:
           POSTGRES_PASSWORD: ci-only-password
         ports: ['5432:5432']
         options: >-
-          --health-cmd 'pg_isready -U paritylens'
+          --health-cmd "pg_isready -U paritylens -d paritylens_test"
           --health-interval 5s --health-timeout 3s --health-retries 15
     steps:
       - uses: actions/checkout@v4
