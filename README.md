@@ -11,7 +11,13 @@
     <a href="#hackathon">Hackathon</a> ·
     <a href="docs/ENGINEERING.md">Engineering</a>
   </p>
-  <p><code>Next.js</code> <code>FastAPI</code> <code>Solana</code> <code>CoinGecko API</code></p>
+  <p><a href="https://nextjs.org"><code>Next.js</code></a> <a href="https://fastapi.tiangolo.com"><code>FastAPI</code></a> <a href="https://solana.com"><code>Solana</code></a> <a href="https://www.coingecko.com/en/api"><code>CoinGecko API</code></a></p>
+  <p>
+    Built for <strong>Long Tail</strong>, organized by
+    <a href="https://x.com/coingecko_api">CoinGecko API (@coingecko_api)</a> and
+    <a href="https://x.com/superteam">Superteam (@superteam)</a>.<br />
+    Built on <a href="https://x.com/solana">Solana (@solana)</a>.
+  </p>
 </div>
 
 ![Stracker market workspace with token/reference comparisons, premium history and an alert composer](docs/images/01-overview.png)
@@ -284,9 +290,9 @@ Official references: [track and submission requirements](https://superteam.fun/e
   <a href="https://solana.com"><img src="docs/brand/solana.png" height="28" alt="Solana" /></a>
 </p>
 
-- **CoinGecko API:** hackathon co-organizer and core RWA/onchain market-data provider.
-- **Superteam:** hackathon co-organizer and Earn submission platform.
-- **Solana:** asset network and wallet-identity infrastructure used by the project; not represented here as a sponsor of Stracker.
+- **[CoinGecko API (@coingecko_api)](https://x.com/coingecko_api):** hackathon co-organizer and core RWA/onchain market-data provider.
+- **[Superteam (@superteam)](https://x.com/superteam):** hackathon co-organizer and Earn submission platform.
+- **[Solana (@solana)](https://x.com/solana):** asset network and wallet-identity infrastructure used by the project; not represented here as a sponsor of Stracker.
 - **Finnhub:** independent equity-reference adapter; not a project sponsor.
 - **Open-source tooling:** Next.js, React, FastAPI, SQLAlchemy, Alembic, PyNaCl, Framer Motion, GSAP and the other dependencies retain their respective licenses.
 - **Builder resources:** CoinGecko/Solana documentation, skills and the Long Tail Builder Kit were used as development references. The product is not presented as an official CoinGecko or Superteam application.

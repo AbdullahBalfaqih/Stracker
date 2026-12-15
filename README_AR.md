@@ -8,6 +8,8 @@
 
 [English documentation](README.md)
 
+مُعدّ لهاكثون **Long Tail** بتنظيم [CoinGecko API (@coingecko_api)](https://x.com/coingecko_api) و[Superteam (@superteam)](https://x.com/superteam)، ومبني على [Solana (@solana)](https://x.com/solana).
+
 ![واجهة Stracker](docs/images/01-overview.png)
 
 ## المشكلة
