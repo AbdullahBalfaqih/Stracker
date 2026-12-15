@@ -33,3 +33,5 @@ Application dependencies are governed by their own licenses and are pinned throu
 The CoinGecko/Solana documentation, official SDKs, MCP tools, skills and Long Tail Builder Kit informed development. Download manifests and upstream provenance are retained under `resources/`; larger downloaded reference trees can be recreated with the provided resource scripts and are not part of the core application.
 
 Original application code is not presented as an official organizer recipe or affiliated product. No blanket open-source license is assigned to original Stracker code at this stage; the repository owner should choose and publish a license before inviting unrestricted reuse.
+
+The `*-card.png` images in `docs/brand/` place the existing, unmodified provider marks on white presentation cards for legibility in both light and dark GitHub themes. The cards link to the corresponding official X profiles and do not imply endorsement.

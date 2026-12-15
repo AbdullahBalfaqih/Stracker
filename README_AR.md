@@ -10,6 +10,16 @@
 
 مُعدّ لهاكثون **Long Tail** بتنظيم [CoinGecko API (@coingecko_api)](https://x.com/coingecko_api) و[Superteam (@superteam)](https://x.com/superteam)، ومبني على [Solana (@solana)](https://x.com/solana).
 
+<div align="center" dir="ltr">
+  <p>
+    <a href="https://x.com/coingecko_api"><img src="docs/brand/coingecko-card.png" width="220" height="72" alt="CoinGecko API — @coingecko_api" /></a>
+    &nbsp;
+    <a href="https://x.com/superteam"><img src="docs/brand/superteam-card.png" width="220" height="72" alt="Superteam — @superteam" /></a>
+    &nbsp;
+    <a href="https://x.com/solana"><img src="docs/brand/solana-card.png" width="220" height="72" alt="Solana — @solana" /></a>
+  </p>
+</div>
+
 ![واجهة Stracker](docs/images/01-overview.png)
 
 ## المشكلة

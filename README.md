@@ -13,6 +13,13 @@
   </p>
   <p><a href="https://nextjs.org"><code>Next.js</code></a> <a href="https://fastapi.tiangolo.com"><code>FastAPI</code></a> <a href="https://solana.com"><code>Solana</code></a> <a href="https://www.coingecko.com/en/api"><code>CoinGecko API</code></a></p>
   <p>
+    <a href="https://x.com/coingecko_api"><img src="docs/brand/coingecko-card.png" width="220" height="72" alt="CoinGecko API — @coingecko_api" /></a>
+    &nbsp;
+    <a href="https://x.com/superteam"><img src="docs/brand/superteam-card.png" width="220" height="72" alt="Superteam — @superteam" /></a>
+    &nbsp;
+    <a href="https://x.com/solana"><img src="docs/brand/solana-card.png" width="220" height="72" alt="Solana — @solana" /></a>
+  </p>
+  <p>
     Built for <strong>Long Tail</strong>, organized by
     <a href="https://x.com/coingecko_api">CoinGecko API (@coingecko_api)</a> and
     <a href="https://x.com/superteam">Superteam (@superteam)</a>.<br />
