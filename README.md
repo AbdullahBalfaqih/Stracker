@@ -261,7 +261,7 @@ npm run web:build
 TEST_POSTGRES_URL=postgresql+psycopg://USER:PASSWORD@localhost/stracker_test pytest -q
 ```
 
-The latest local SQLite run completed with **58 passing tests and three PostgreSQL-only skips**. Earlier local PostgreSQL validation completed with 61 passing tests. Adapter unit tests use mocked upstream transports; those results do not establish live-feed accuracy or entitlements.
+The latest local SQLite run completed with **62 passing tests and three PostgreSQL-only skips**. Earlier local PostgreSQL validation completed with 61 passing tests. Adapter unit tests use mocked upstream transports; those results do not establish live-feed accuracy or entitlements.
 
 Browser checks cover alert validation and local saves, route-state persistence, distinct interactive chart histories, touch/keyboard controls, reduced motion, desktop/mobile layouts, Arabic RTL and the exact user-supplied Stracker identity. To run browser checks, install Playwright and Chromium, start both services, generate `frontend/portable/index.html` with `npm run web:portable`, then run the relevant script in `tests/browser_*.py`.
 
@@ -323,6 +323,7 @@ These are planned improvements, not existing production capabilities.
 | --- | --- |
 | [Engineering reference](docs/ENGINEERING.md) | Detailed live setup, architecture, precision policy, API map and evidence semantics. |
 | [Frontend guide](frontend/README.md) | Application structure, motion, portable demo and UI checks. |
+| [Free-tier deployment](docs/FREE_DEPLOYMENT.md) | Serverless API, Supabase database and scheduling constraints. |
 | [Deployment](docs/DEPLOYMENT.md) | Processes, containers, database and reverse-proxy requirements. |
 | [Security model](docs/SECURITY.md) | Trust boundaries, implemented controls, limitations and reporting guidance. |
 | [Validation](docs/VALIDATION.md) | Executed checks and explicitly unverified areas. |

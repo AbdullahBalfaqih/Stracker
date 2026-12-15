@@ -22,3 +22,6 @@ include = ["app*"]
 [tool.ruff.lint.per-file-ignores]
 "resources/**" = ["ALL"]
 ".agents/**" = ["ALL"]
+
+[tool.vercel]
+entrypoint = "app.main:app"

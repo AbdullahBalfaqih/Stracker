@@ -1,0 +1,2 @@
+# Reuse the tested lock for Vercel Python dependency installation.
+-r requirements.lock

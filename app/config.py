@@ -23,6 +23,7 @@ class Settings(BaseSettings):
     max_assets: int = Field(10, ge=1, le=100)
     provider_rpm: int = Field(45, ge=1, le=500)
     allow_fixture_demo: bool = False
+    collector_secret: SecretStr = SecretStr("")
     auto_migrate_dev: bool = True
     cors_origins: list[str] = []
 
@@ -33,6 +34,8 @@ class Settings(BaseSettings):
                 "local-"
             ):
                 raise ValueError("Production requires a unique JWT_SECRET of at least 48 characters")
+            if self.collector_secret.get_secret_value() and len(self.collector_secret.get_secret_value()) < 32:
+                raise ValueError("COLLECTOR_SECRET must be at least 32 characters when configured")
             if not self.public_origin.startswith("https://"):
                 raise ValueError("Production requires an HTTPS PUBLIC_ORIGIN")
             if self.auto_migrate_dev or self.allow_fixture_demo:

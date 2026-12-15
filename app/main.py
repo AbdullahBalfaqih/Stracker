@@ -1,5 +1,6 @@
 from contextlib import asynccontextmanager
 import logging
+import hmac
 from pathlib import Path
 import time
 import uuid
@@ -60,7 +61,7 @@ async def security_headers(request: Request, call_next):
             "Permissions-Policy": "camera=(), microphone=(), geolocation=()",
         }
     )
-    if request.url.path.startswith(("/v1/auth", "/v1/alerts", "/v1/events", "/v1/me")):
+    if request.url.path.startswith(("/v1/auth", "/v1/alerts", "/v1/events", "/v1/me", "/internal/")):
         response.headers["Cache-Control"] = "no-store"
     return response
 
@@ -133,7 +134,12 @@ def require_asset(db, asset_id):
 
 @app.get("/", include_in_schema=False)
 def index():
-    return {"service": "paritylens-api", "frontend": "Next.js application", "docs": "/docs", "legacy_console": "/legacy"}
+    return {
+        "service": "stracker-api",
+        "frontend": "Next.js application",
+        "docs": "/docs",
+        "legacy_console": "/legacy",
+    }
 
 
 @app.get("/legacy", include_in_schema=False)
@@ -143,7 +149,7 @@ def legacy_console():
 
 @app.get("/health/live")
 def live():
-    return {"status": "ok", "service": "paritylens", "version": "0.1.0"}
+    return {"status": "ok", "service": "stracker", "version": "0.1.0"}
 
 
 @app.get("/health/ready")
@@ -377,3 +383,21 @@ def demo_scenarios():
     from .demo import scenarios
 
     return {"mode": "SYNTHETIC_FIXTURE_NOT_MARKET_DATA", "persisted": False, "items": scenarios()}
+
+
+@app.post("/internal/collect", include_in_schema=False)
+async def scheduled_collect(request: Request):
+    """Private scheduler entrypoint; it never registers assets or changes policy."""
+    settings = get_settings()
+    secret = settings.collector_secret.get_secret_value()
+    if not secret:
+        raise HTTPException(503, "Scheduled collection is not configured")
+    expected = f"Bearer {secret}"
+    if not hmac.compare_digest(request.headers.get("authorization", "").encode(), expected.encode()):
+        raise HTTPException(401, "Unauthorized")
+    from .scheduled import collect_once
+
+    try:
+        return await collect_once(settings)
+    except TimeoutError:
+        raise HTTPException(503, "Collection time budget exhausted") from None
