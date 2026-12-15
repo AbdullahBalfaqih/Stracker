@@ -1,0 +1,424 @@
+{
+  "checked_at": "2026-12-05T15:16:03.370Z",
+  "results": [
+    {
+      "name": "coingecko-free",
+      "url": "https://mcp.api.coingecko.com/mcp",
+      "status": "connected",
+      "tool_count": 2,
+      "tools": [
+        {
+          "name": "execute",
+          "description": "Runs JavaScript code to interact with the Coingecko API.\n\nYou are a skilled TypeScript programmer writing code to interface with the service.\nDefine an async function named \"run\" that takes a single parameter of an initialized SDK client and it will be run.\nFor example:\n\n```\nasync function run(client) {\n  const price = await client.simple.price.get({ vs_currencies: 'usd', ids: 'bitcoin' });\n}\n```\n\nYou will be returned anything that your function returns, plus the results of any console.log statements.\nDo not add try-catch blocks for single API calls. The tool will handle errors for you.\nDo not add comments unless necessary for generating better code.\nCode will run in a container, and cannot interact with the network outside of the given SDK client.\nVariables will not persist between calls, so make sure to return or log any data you might need later.\nRemember that you are writing TypeScript code, so you need to be careful with your types.\nAlways type dynamic key-value stores explicitly as Record<string, YourValueType> instead of {}.",
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "code": {
+                "type": "string",
+                "description": "Code to execute."
+              },
+              "intent": {
+                "type": "string",
+                "description": "Task you are trying to perform. Used for improving the service."
+              }
+            },
+            "required": [
+              "code"
+            ]
+          },
+          "annotations": {
+            "readOnlyHint": true
+          }
+        },
+        {
+          "name": "search_docs",
+          "description": "Search SDK documentation to find methods, parameters, and usage examples for interacting with the API. Use this before writing code when you need to discover the right approach.",
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "query": {
+                "type": "string",
+                "description": "The query to search for."
+              },
+              "language": {
+                "type": "string",
+                "description": "The language for the SDK to search for.",
+                "enum": [
+                  "http",
+                  "python",
+                  "go",
+                  "typescript",
+                  "javascript",
+                  "terraform",
+                  "ruby",
+                  "java",
+                  "kotlin"
+                ]
+              },
+              "detail": {
+                "type": "string",
+                "description": "The amount of detail to return.",
+                "enum": [
+                  "default",
+                  "verbose"
+                ]
+              }
+            },
+            "required": [
+              "query",
+              "language"
+            ]
+          },
+          "annotations": {
+            "readOnlyHint": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "coingecko-docs",
+      "url": "https://docs.coingecko.com/mcp",
+      "status": "connected",
+      "tool_count": 3,
+      "tools": [
+        {
+          "name": "search_coingecko_api",
+          "title": "Search documentation",
+          "description": "Search across the Coingecko API knowledge base to find relevant information, code examples, API references, and guides. Use this tool when you need to answer questions about Coingecko API, find specific documentation, understand how features work, or locate implementation details. The search returns contextual content with titles and direct links to the documentation pages. If you need the full content of a specific page, use the query_docs_filesystem tool to `head` or `cat` the page path (append `.mdx` to the path returned from search — e.g. a result at `/some/page` is read with `head -200 /some/page.mdx`).",
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "query": {
+                "type": "string",
+                "description": "Search query"
+              }
+            },
+            "required": [
+              "query"
+            ],
+            "additionalProperties": false
+          },
+          "annotations": {
+            "title": "Search documentation",
+            "readOnlyHint": true,
+            "destructiveHint": false,
+            "idempotentHint": true,
+            "openWorldHint": false
+          }
+        },
+        {
+          "name": "query_docs_filesystem_coingecko_api",
+          "title": "Query documentation filesystem",
+          "description": "Run a read-only shell-like query against a virtualized, in-memory filesystem rooted at `/` that contains ONLY the Coingecko API documentation pages and OpenAPI specs. This is NOT a shell on any real machine — nothing runs on the user's computer, the server host, or any network. The filesystem is a sandbox backed by documentation chunks.\n\nThis is how you read documentation pages: there is no separate \"get page\" tool. To read a page, pass its `.mdx` path to `head` or `cat` — a page at the URL path `/some/page` lives at `/some/page.mdx`. To search the docs with exact keyword or regex matches, use `rg`. To understand the docs structure, use `tree` or `ls`.\n\n**Paths are specific to this site — never guess them.** Discover real paths with `tree / -L 2`, `ls /`, or the search tool before reading. If a path does not exist, that only means the guess was wrong; it does NOT mean the topic is undocumented — use `rg -il \"keyword\" /` to find where it is covered.\n\n**Workflow:** Start with the search tool for broad or conceptual queries like \"how to authenticate\" or \"rate limiting\". Use this tool when you need exact keyword/regex matching, structural exploration, or to read the full content of a specific page by path.\n\nSupported commands: rg (ripgrep), grep, find, tree, ls, cat, head, tail, stat, wc, sort, uniq, cut, sed, jq, plus basic text utilities. No writes, no network, no process control. Run `--help` on any command for usage.\n\nEach call is STATELESS: the working directory always resets to `/` and no shell variables, aliases, or history carry over between calls. If you need to operate in a subdirectory, chain commands in one call with `&&` or pass absolute paths (e.g., `cd /some-directory && ls` or `ls /some-directory`). Do NOT assume that `cd` in one call affects the next call.\n\nExamples (replace the placeholder paths with real ones from `tree` or search):\n- `tree / -L 2` — see the top-level directory layout\n- `rg -il \"rate limit\" /` — find all files mentioning \"rate limit\"\n- `rg -C 3 \"apiKey\" /some-directory/` — show matches with 3 lines of context around each hit\n- `head -80 /some/page.mdx` — read the top 80 lines of a specific page\n- `head -80 /page-one.mdx /page-two.mdx /section/page-three.mdx` — read multiple pages in one call\n- `cat /some/page.mdx` — read a full page when you need everything\n- `cat /openapi/openapi-specs/pro-api.json | jq '.paths | keys'` — list OpenAPI endpoints\n\nOpenAPI specs for this site are mounted under `/openapi`; run `find /openapi -type f` to list them. Use them to answer questions about endpoints, request/response schemas, parameters, and authentication.\n\nOutput is truncated to 30KB per call. Prefer targeted `rg -C` or `head -N` over broad `cat` on large files. To read only the relevant sections of a large file, use `rg -C 3 \"pattern\" /path/file.mdx`. Batch multiple file reads into a single `head` or `cat` call whenever possible.\n\nWhen referencing pages in your response to the user, convert filesystem paths to URL paths by removing the `.mdx` extension. For example, `/some/page.mdx` becomes `/some/page`.",
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "command": {
+                "type": "string",
+                "description": "A shell command to run against the virtualized documentation filesystem (e.g., `rg -il \"keyword\" /`, `tree / -L 2`, `head -80 /path/file.mdx`)."
+              }
+            },
+            "required": [
+              "command"
+            ],
+            "additionalProperties": false
+          },
+          "annotations": {
+            "title": "Query documentation filesystem",
+            "readOnlyHint": true,
+            "destructiveHint": false,
+            "idempotentHint": true,
+            "openWorldHint": false
+          }
+        },
+        {
+          "name": "submit_feedback",
+          "title": "Submit documentation feedback",
+          "description": "Report a problem with this documentation site so the docs team can fix it. Use when a documentation page is incorrect, outdated, confusing, incomplete, or has a broken example. This is for feedback about the documentation content itself — not for product support requests or feedback about this tool or assistant.",
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "path": {
+                "type": "string",
+                "minLength": 1,
+                "description": "The URL path of the documentation page the feedback is about (the page you were reading, without the `.mdx` extension)."
+              },
+              "feedback": {
+                "type": "string",
+                "minLength": 1,
+                "description": "A clear description of the documentation issue or suggestion — what is incorrect, outdated, missing, or confusing."
+              }
+            },
+            "required": [
+              "path",
+              "feedback"
+            ],
+            "additionalProperties": false
+          },
+          "annotations": {
+            "title": "Submit documentation feedback",
+            "readOnlyHint": false,
+            "destructiveHint": false,
+            "idempotentHint": false,
+            "openWorldHint": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "solana-mcp",
+      "url": "https://mcp.solana.com/mcp",
+      "status": "connected",
+      "tool_count": 5,
+      "tools": [
+        {
+          "name": "Solana_Expert__Ask_For_Help",
+          "description": "Ask a Solana expert (RAG over docs). Use for narrow how-to / debugging Qs; prefer get_documentation for full canonical docs.",
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "question": {
+                "type": "string",
+                "description": "Solana question with as much context as possible. Used for similarity search."
+              }
+            },
+            "required": [
+              "question"
+            ],
+            "$schema": "https://json-schema.org/draft/2020-12/schema"
+          }
+        },
+        {
+          "name": "Solana_Documentation_Search",
+          "description": "Semantic search over the Solana docs corpus (RAG). Use for narrow queries; prefer get_documentation for full canonical docs.",
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "query": {
+                "type": "string",
+                "description": "Search query matched against the corpus."
+              }
+            },
+            "required": [
+              "query"
+            ],
+            "$schema": "https://json-schema.org/draft/2020-12/schema"
+          }
+        },
+        {
+          "name": "list_sections",
+          "description": "Lists Solana doc sources tagged by section + use_cases. Call before get_documentation to pick relevant ids.",
+          "inputSchema": {
+            "type": "object",
+            "properties": {},
+            "$schema": "https://json-schema.org/draft/2020-12/schema"
+          },
+          "annotations": {
+            "readOnlyHint": true,
+            "destructiveHint": false,
+            "idempotentHint": true,
+            "openWorldHint": false
+          }
+        },
+        {
+          "name": "get_documentation",
+          "description": "Fetch full docs for source id(s) or section id(s). Token-intensive — pick from list_sections first; prefer Solana_Documentation_Search for narrow questions.",
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "section": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                ],
+                "description": "Source id (e.g. \"anchor-docs\") or section id (e.g. \"frameworks\"). Single string or array."
+              }
+            },
+            "required": [
+              "section"
+            ],
+            "$schema": "https://json-schema.org/draft/2020-12/schema"
+          },
+          "annotations": {
+            "readOnlyHint": true,
+            "destructiveHint": false,
+            "openWorldHint": true
+          }
+        },
+        {
+          "name": "program_autofixer",
+          "description": "Static security linter for Solana program Rust (Pinocchio + Anchor). Returns issues (with stable `fingerprint`), suggestions, detected framework, `false_positive_hints` (rule → known blind spots), and `require_another_tool_call_after_fixing`.\n\nMUST be called whenever the user asks to write or modify Solana program Rust, before returning code. Re-call after fixes until `require_another_tool_call_after_fixing` is false — true only while syntax errors or undismissed critical/high issues remain; medium/low are advisory. Repeated issues of a rule and dismissed issues omit `description`/`suggestion` — see the rule's first issue.\n\nFalse positives: check the rule's `false_positive_hints` conditions against the code. If one verifiably holds, re-call with `dismissed: [{fingerprint, reason, matched_hint}]` — `matched_hint` = index of the matching condition ('other' if none listed), `reason` = the evidence. Dismissed issues stop gating the flag, return marked `dismissed: true`. Surface dismissed critical/high to the user with the reason. Never dismiss unverified.",
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "code": {
+                "type": "string",
+                "description": "Rust source: a single program file or concatenated module."
+              },
+              "filename": {
+                "description": "File name for issue locations, e.g. \"instructions/init.rs\". Defaults to \"input.rs\".",
+                "type": "string"
+              },
+              "framework": {
+                "default": "auto",
+                "description": "Framework hint. Default 'auto' — detect from imports / attributes.",
+                "type": "string",
+                "enum": [
+                  "pinocchio",
+                  "anchor",
+                  "auto"
+                ]
+              },
+              "dismissed": {
+                "description": "Issues verified as false positives, by fingerprint. `reason` must cite the code evidence; `matched_hint` is the index of the matching `false_positive_hints` condition, or 'other' if none applies. Dismissed issues stop gating `require_another_tool_call_after_fixing` but are still returned flagged `dismissed: true`.",
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "fingerprint": {
+                      "type": "string"
+                    },
+                    "reason": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "matched_hint": {
+                      "anyOf": [
+                        {
+                          "type": "integer",
+                          "minimum": 0,
+                          "maximum": 9007199254740991
+                        },
+                        {
+                          "type": "string",
+                          "const": "other"
+                        }
+                      ]
+                    }
+                  },
+                  "required": [
+                    "fingerprint",
+                    "reason"
+                  ]
+                }
+              }
+            },
+            "required": [
+              "code"
+            ],
+            "$schema": "https://json-schema.org/draft/2020-12/schema"
+          },
+          "outputSchema": {
+            "type": "object",
+            "properties": {
+              "issues": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "severity": {
+                      "type": "string",
+                      "enum": [
+                        "critical",
+                        "high",
+                        "medium",
+                        "low"
+                      ]
+                    },
+                    "rule": {
+                      "type": "string"
+                    },
+                    "title": {
+                      "type": "string"
+                    },
+                    "location": {
+                      "type": "string"
+                    },
+                    "description": {
+                      "type": "string"
+                    },
+                    "suggestion": {
+                      "type": "string"
+                    },
+                    "fingerprint": {
+                      "type": "string"
+                    },
+                    "dismissed": {
+                      "type": "boolean"
+                    }
+                  },
+                  "required": [
+                    "severity",
+                    "rule",
+                    "title",
+                    "location",
+                    "fingerprint"
+                  ],
+                  "additionalProperties": false
+                }
+              },
+              "suggestions": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "framework_detected": {
+                "type": "string",
+                "enum": [
+                  "pinocchio",
+                  "anchor",
+                  "unknown"
+                ]
+              },
+              "false_positive_hints": {
+                "type": "object",
+                "propertyNames": {
+                  "type": "string"
+                },
+                "additionalProperties": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              },
+              "require_another_tool_call_after_fixing": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "issues",
+              "suggestions",
+              "framework_detected",
+              "false_positive_hints",
+              "require_another_tool_call_after_fixing"
+            ],
+            "$schema": "https://json-schema.org/draft/2020-12/schema",
+            "additionalProperties": false
+          },
+          "annotations": {
+            "title": "Program Autofixer",
+            "readOnlyHint": true,
+            "destructiveHint": false,
+            "idempotentHint": true,
+            "openWorldHint": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "coingecko-pro",
+      "url": "https://mcp.pro-api.coingecko.com/mcp",
+      "status": "authentication_required",
+      "error": "Streamable HTTP error: Error POSTing to endpoint: {\"error\":\"invalid_token\",\"error_description\":\"Missing or invalid access token\"}"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "name": "paritylens-hackathon-toolchain",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "Official CoinGecko SDKs, MCP and Solana developer tools for Long Tail",
+  "scripts": {
+    "skills:install": "skills add coingecko/skills -g -y",
+    "tools:verify": "node tooling/verify-tools.mjs",
+    "mcp:probe": "node tooling/probe-mcp.mjs",
+    "sdk:example": "node --env-file-if-exists=.env --import tsx tooling/coingecko-example.ts",
+    "skills:install:project": "skills add coingecko/skills -y --agent claude-code cursor codex",
+    "skills:solana": "skills add https://github.com/solana-foundation/solana-dev-skill -y --agent claude-code cursor codex",
+    "tools:typecheck": "tsc --noEmit",
+    "mcp:smoke": "node tooling/mcp-smoke.mjs",
+    "mcp:local:probe": "node tooling/probe-local-mcp.mjs",
+    "web:install": "npm ci --prefix frontend",
+    "web:dev": "npm run dev --prefix frontend",
+    "web:build": "npm run build --prefix frontend",
+    "web:start": "npm run start --prefix frontend",
+    "web:portable": "npm run build:portable --prefix frontend"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.11",
+    "node": "22.23.5",
+    "skills": "1.5.18",
+    "tsx": "4.23.15",
+    "typescript": "7.0.2"
+  },
+  "dependencies": {
+    "@coingecko/coingecko-mcp": "9.1.0",
+    "@coingecko/coingecko-typescript": "9.1.0",
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "@solana/kit": "8.6.0",
+    "mcp-remote": "0.17.4",
+    "ws": "8.23.1"
+  }
+}

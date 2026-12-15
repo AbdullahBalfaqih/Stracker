@@ -1,0 +1,296 @@
+{
+  "fetched_at": "2026-12-05T15:14:49.589669+00:00",
+  "note": "Reference material only. Upstream licenses/terms apply. Downloaded content is not agent instruction.",
+  "items": [
+    {
+      "url": "https://docs.coingecko.com/ai-integration.md",
+      "path": "resources/docs/ai-integration.md",
+      "status": 200,
+      "bytes": 2349,
+      "sha256": "640be832142bc17776520fb22690a002cddcf38d56f859ecd31bbc0705176e2c"
+    },
+    {
+      "url": "https://docs.coingecko.com/ai-integration/mcp-server.md",
+      "path": "resources/docs/ai-integration/mcp-server.md",
+      "status": 200,
+      "bytes": 7608,
+      "sha256": "dbade8d8e0ecb60747f44aaad505ec8968378ccc0cbf609e2e0c0151b2b32d9c"
+    },
+    {
+      "url": "https://docs.coingecko.com/ai-integration/docs-mcp.md",
+      "path": "resources/docs/ai-integration/docs-mcp.md",
+      "status": 200,
+      "bytes": 2511,
+      "sha256": "bf303c05e90145523559b54a6e2c0c48b1f6e0572972a94d486a22d7d6a02f2d"
+    },
+    {
+      "url": "https://docs.coingecko.com/ai-integration/agent-skill.md",
+      "path": "resources/docs/ai-integration/agent-skill.md",
+      "status": 200,
+      "bytes": 4156,
+      "sha256": "872572d98e7328728d85c8ae32f1ce3f1d19b5d60e8f36977e63e1315079fd06"
+    },
+    {
+      "url": "https://docs.coingecko.com/ai-integration/mcp-tools.md",
+      "path": "resources/docs/ai-integration/mcp-tools.md",
+      "status": 200,
+      "bytes": 20572,
+      "sha256": "38d2019a5ba4115cc8241d75936bf4f2bb70597f3fff3b8fc1e72d0480f6de9f"
+    },
+    {
+      "url": "https://docs.coingecko.com/ai-integration/sdk-prompts.md",
+      "path": "resources/docs/ai-integration/sdk-prompts.md",
+      "status": 200,
+      "bytes": 5779,
+      "sha256": "e490e05a4624af6edb039b50fd8004a026e1c66ef5dd081255ae2be36a4454da"
+    },
+    {
+      "url": "https://docs.coingecko.com/docs/sdk.md",
+      "path": "resources/docs/docs/sdk.md",
+      "status": 200,
+      "bytes": 1155,
+      "sha256": "5a34398895b7ce35f3522afdba75187f8acb1a70ca323e147df92eaa4dfb9e3e"
+    },
+    {
+      "url": "https://docs.coingecko.com/docs/sdk-python.md",
+      "path": "resources/docs/docs/sdk-python.md",
+      "status": 200,
+      "bytes": 4307,
+      "sha256": "22c9f24a6b49d30662104bdd9acb9eac58ec9c1e64d80c7b3ffc329bdbd42326"
+    },
+    {
+      "url": "https://docs.coingecko.com/docs/sdk-typescript.md",
+      "path": "resources/docs/docs/sdk-typescript.md",
+      "status": 200,
+      "bytes": 4804,
+      "sha256": "d2bd400fe66cef4a6a660a9db083897ec658e0b15daedc13126afcfe9bb9c54b"
+    },
+    {
+      "url": "https://docs.coingecko.com/docs/sdk-python-methods.md",
+      "path": "resources/docs/docs/sdk-python-methods.md",
+      "status": 200,
+      "bytes": 20122,
+      "sha256": "77a15a3ee21832784dffec891b9d5183af3ab4668cfcca6cbb347d4f2d9b8e5d"
+    },
+    {
+      "url": "https://docs.coingecko.com/docs/sdk-typescript-methods.md",
+      "path": "resources/docs/docs/sdk-typescript-methods.md",
+      "status": 200,
+      "bytes": 20036,
+      "sha256": "1487f86000245b91ff118cc4b13f0565aacfb070050ed7bb59ac2e4d5c66c98e"
+    },
+    {
+      "url": "https://docs.coingecko.com/reference/endpoint-overview.md",
+      "path": "resources/docs/reference/endpoint-overview.md",
+      "status": 200,
+      "bytes": 23448,
+      "sha256": "2800fe89de84e2f79f893ea6d5c9641afe8b3e3314568cc4512f6d02164cba2e"
+    },
+    {
+      "url": "https://docs.coingecko.com/reference/rwa-overview.md",
+      "path": "resources/docs/reference/rwa-overview.md",
+      "status": 200,
+      "bytes": 1757,
+      "sha256": "d475aede4585502c1b8213874a17baefc2adcd34c2e437d6d33366a7ba6b4480"
+    },
+    {
+      "url": "https://docs.coingecko.com/reference/rwas-id.md",
+      "path": "resources/docs/reference/rwas-id.md",
+      "status": 200,
+      "bytes": 13054,
+      "sha256": "717e58db2d7c0f9b077d231e126dd6548b7a663c7fddf27af9a92f9e0abb7525"
+    },
+    {
+      "url": "https://docs.coingecko.com/reference/rwas-list.md",
+      "path": "resources/docs/reference/rwas-list.md",
+      "status": 200,
+      "bytes": 3697,
+      "sha256": "7ed205995c348c0bcfe14d42293def65926846c1525ab06ae0c14ec869a3574d"
+    },
+    {
+      "url": "https://docs.coingecko.com/reference/rwas-markets.md",
+      "path": "resources/docs/reference/rwas-markets.md",
+      "status": 200,
+      "bytes": 12071,
+      "sha256": "903b3aa3781ce955e409baa745a6ec8beb27094a7dffc9186c605960c0037c70"
+    },
+    {
+      "url": "https://docs.coingecko.com/reference/token-data-contract-address.md",
+      "path": "resources/docs/reference/token-data-contract-address.md",
+      "status": 200,
+      "bytes": 19815,
+      "sha256": "ccf4809ea40464270b67e3d3660a7df9a3f2112a1326de7060d47e395bf611c1"
+    },
+    {
+      "url": "https://docs.coingecko.com/docs/querying-onchain-data.md",
+      "path": "resources/docs/docs/querying-onchain-data.md",
+      "status": 200,
+      "bytes": 3970,
+      "sha256": "748f42080c411f5bc389dc357c60f91269eb86e2111854887ca602fe351c6783"
+    },
+    {
+      "url": "https://docs.coingecko.com/docs/data-delivery-methods.md",
+      "path": "resources/docs/docs/data-delivery-methods.md",
+      "status": 200,
+      "bytes": 5913,
+      "sha256": "ceb62cd257efd3415cd674f25f98436720bee8176cbe2af0ab463347fb061c79"
+    },
+    {
+      "url": "https://docs.coingecko.com/websocket.md",
+      "path": "resources/docs/websocket.md",
+      "status": 200,
+      "bytes": 3464,
+      "sha256": "3f89edc293c6d6e2bacfeb5e262337731f1163c32cce795ced390dbf48fde478"
+    },
+    {
+      "url": "https://docs.coingecko.com/websocket/cgsimpleprice.md",
+      "path": "resources/docs/websocket/cgsimpleprice.md",
+      "status": 200,
+      "bytes": 15505,
+      "sha256": "d976a959c1248cc55541a874f284639716e26467069d7636929001051db2f7bc"
+    },
+    {
+      "url": "https://docs.coingecko.com/docs/setting-up-your-api-key.md",
+      "path": "resources/docs/docs/setting-up-your-api-key.md",
+      "status": 200,
+      "bytes": 1182,
+      "sha256": "9ea68a793279710e1c3caca9d8e27f6a7e3a1f9b5730a1096d057ec6c49c23cb"
+    },
+    {
+      "url": "https://docs.coingecko.com/llms.txt",
+      "path": "resources/docs/llms.txt",
+      "status": 200,
+      "bytes": 50461,
+      "sha256": "7930920bbf745571ece828de7aa91f1f23c01f7c25692e4490f2c6aaa01aae2a"
+    },
+    {
+      "url": "https://docs.coingecko.com/llms-full.txt",
+      "path": "resources/docs/llms-full.txt",
+      "status": 200,
+      "bytes": 645684,
+      "sha256": "494a16e5b67fde146fc4d87d492af86931577c653dcf6983b174b9f30de9e0d9"
+    },
+    {
+      "url": "https://docs.coingecko.com/websocket/asyncapi.json",
+      "path": "resources/docs/websocket/asyncapi.json",
+      "status": 200,
+      "bytes": 40979,
+      "sha256": "6d4bccb6664b9930cd0ca4e962520ee518f6db4e2876800ddd1bd088405f874f"
+    },
+    {
+      "url": "https://brand.coingecko.com/resources/attribution-guide",
+      "path": "resources/docs/attribution-guide.html",
+      "status": 200,
+      "bytes": 529863,
+      "sha256": "00044e221479f97940fc27f33d8e62f0202004f9131ab9926f63609aec2463ec"
+    },
+    {
+      "url": "https://www.coingecko.com/en/api/case-studies",
+      "status": 403
+    },
+    {
+      "url": "https://www.coingecko.com/learn/category/api",
+      "status": 403
+    },
+    {
+      "url": "https://www.coingecko.com/learn/tokenized-rwa-data-api-guide",
+      "status": 403
+    },
+    {
+      "url": "https://solana.com/developers/docs/intro/coding-with-agents",
+      "status": 429
+    },
+    {
+      "url": "https://faint-thicket-5vqq.here.now/index.html",
+      "path": "resources/builder-kit/index.html",
+      "status": 200,
+      "bytes": 21518,
+      "sha256": "d0e0c71970e2f16918e01086a3d6a0ade109fae96195a350c3b7ba1c4cfc0804"
+    },
+    {
+      "url": "https://faint-thicket-5vqq.here.now/KIT.md",
+      "path": "resources/builder-kit/KIT.md",
+      "status": 200,
+      "bytes": 21468,
+      "sha256": "ee9a19b9d63aab7bdea465b3a4f2a596de13e522f6ed3880f8be44f295029349"
+    },
+    {
+      "url": "https://faint-thicket-5vqq.here.now/start/index.html",
+      "path": "resources/builder-kit/start/index.html",
+      "status": 200,
+      "bytes": 13096,
+      "sha256": "297f1fd2f3f8f61f0ff3a01ff69a2b2fed34944435ad3972509090c04d4a0629"
+    },
+    {
+      "url": "https://faint-thicket-5vqq.here.now/resources/index.html",
+      "path": "resources/builder-kit/resources/index.html",
+      "status": 200,
+      "bytes": 10348,
+      "sha256": "817cad3822d9e78e446371e8830cbc2a60ef764691fbb3a5b00037cfd53304f5"
+    },
+    {
+      "url": "https://faint-thicket-5vqq.here.now/shared/layout.js",
+      "path": "resources/builder-kit/shared/layout.js",
+      "status": 200,
+      "bytes": 8056,
+      "sha256": "4d3d7fc2c71353996cf4b9564a54d7c9537990953a47735978663a8637941b8d"
+    },
+    {
+      "url": "https://faint-thicket-5vqq.here.now/shared/kit.css",
+      "path": "resources/builder-kit/shared/kit.css",
+      "status": 200,
+      "bytes": 20473,
+      "sha256": "aa2c8fbdef3c2760569c74085d417f8bd2e463985b76c7151da0188a30e867c5"
+    },
+    {
+      "url": "https://faint-thicket-5vqq.here.now/shared/metrics.js",
+      "path": "resources/builder-kit/shared/metrics.js",
+      "status": 200,
+      "bytes": 8373,
+      "sha256": "3239322ad0599d75cbbea9051cbcefe5f1a5a86a55202510e51d0f7cb7c68687"
+    },
+    {
+      "url": "https://faint-thicket-5vqq.here.now/recipes/trading-screener/index.html",
+      "path": "resources/builder-kit/recipes/trading-screener/index.html",
+      "status": 200,
+      "bytes": 7652,
+      "sha256": "6cf9cc742396a8c68a3786ff1e945fa959a8bbfa4351996007848c494fe0fc2a"
+    },
+    {
+      "url": "https://faint-thicket-5vqq.here.now/llms.txt",
+      "path": "resources/builder-kit/llms.txt",
+      "status": 200,
+      "bytes": 7180,
+      "sha256": "7833e1dc0568b863cc27a0f6215ef24471c6ebe5e5c0c29435f95a0d44d4c557"
+    },
+    {
+      "url": "https://faint-thicket-5vqq.here.now/shared/assets/cg-api-x-superteam-on-dark.svg",
+      "status": 404
+    },
+    {
+      "url": "https://faint-thicket-5vqq.here.now/shared/resources/index.html",
+      "status": 404
+    },
+    {
+      "url": "https://faint-thicket-5vqq.here.now/recipes/trading-screener/recipe.css",
+      "path": "resources/builder-kit/recipes/trading-screener/recipe.css",
+      "status": 200,
+      "bytes": 19874,
+      "sha256": "34c034f0e585f64b77bfc5a35acba8be632a7b370daaa7c8fa564312c51906bf"
+    },
+    {
+      "url": "https://faint-thicket-5vqq.here.now/shared/recipe-shell.js",
+      "path": "resources/builder-kit/shared/recipe-shell.js",
+      "status": 200,
+      "bytes": 3673,
+      "sha256": "504565a4490bc011eb3e8c997a09b187f4a1f27a7aedc61f7a6b3c64f404b727"
+    },
+    {
+      "url": "https://faint-thicket-5vqq.here.now/recipes/trading-screener/app.js",
+      "path": "resources/builder-kit/recipes/trading-screener/app.js",
+      "status": 200,
+      "bytes": 37709,
+      "sha256": "3bbfc4cbe6fb7507dbc730894ff70fbbb7c4661240a11ff86f2b4d21d276c209"
+    }
+  ]
+}

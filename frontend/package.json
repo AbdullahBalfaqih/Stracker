@@ -1,0 +1,32 @@
+{
+  "name": "paritylens-web",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev --hostname 0.0.0.0 --port 3000",
+    "build": "next build --webpack",
+    "start": "node scripts/start-server.mjs",
+    "typecheck": "tsc --noEmit",
+    "build:portable": "node scripts/build-portable.mjs",
+    "test:charts": "node scripts/test-charts.mjs"
+  },
+  "dependencies": {
+    "@gsap/react": "^2.1.2",
+    "bs58": "^6.0.0",
+    "framer-motion": "^15.0.1",
+    "gsap": "^3.15.1",
+    "lucide-react": "^0.577.0",
+    "next": "^16.5.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "esbuild": "^0.28.2",
+    "prettier": "3.10.2",
+    "typescript": "^5.9.0"
+  }
+}

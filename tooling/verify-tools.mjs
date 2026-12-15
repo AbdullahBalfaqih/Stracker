@@ -1,0 +1,10 @@
+import { createRequire } from 'node:module';
+import { existsSync } from 'node:fs';
+import Coingecko from '@coingecko/coingecko-typescript';
+import { Client } from '@modelcontextprotocol/sdk/client/index.js';
+import { createSolanaRpc } from '@solana/kit';
+import WebSocket from 'ws';
+const require = createRequire(import.meta.url);
+const results={node:process.version, imports:{coingecko:typeof Coingecko,mcp:typeof Client,solana:typeof createSolanaRpc,websocket:typeof WebSocket},skills:{coingecko:existsSync('.agents/skills/coingecko/SKILL.md'),solana:existsSync('.agents/skills/solana-dev/SKILL.md')},configs:['.mcp.json','.cursor/mcp.json','.vscode/mcp.json','.codex/config.toml'].every(existsSync), local_mcp:existsSync(require.resolve('@coingecko/coingecko-mcp'))};
+console.log(JSON.stringify(results,null,2));
+if(Object.values(results.skills).some(v=>!v)||!results.configs)process.exitCode=1;

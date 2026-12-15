@@ -1,0 +1,31 @@
+{
+  "project": "Stracker",
+  "date": "2026-12-05",
+  "tests": {
+    "sqlite": {
+      "passed": 58,
+      "skipped": 3
+    },
+    "postgresql17": {
+      "passed": 61,
+      "skipped": 0
+    },
+    "browser": {
+      "desktop": true,
+      "mobile_390px": true,
+      "javascript_errors": 0
+    }
+  },
+  "live_feed_validated": false,
+  "docker_compose_executed": false,
+  "onchain_program_deployed": false,
+  "providers_configured": false,
+  "versions": {
+    "fastapi": "0.165.2",
+    "sqlalchemy": "2.1.10",
+    "pydantic": "2.14.4",
+    "psycopg": "3.3.9",
+    "pytest": "9.0.3",
+    "ruff": "0.17.6"
+  }
+}

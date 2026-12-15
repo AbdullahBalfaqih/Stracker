@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "coingecko-local": {
+      "command": "python",
+      "args": [
+        "tooling/run-local-mcp.py"
+      ]
+    }
+  }
+}

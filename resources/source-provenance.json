@@ -1,0 +1,508 @@
+{
+  "sources": [
+    {
+      "url": "https://github.com/coingecko/skills",
+      "commit": "84fb359ffd4667aa2a772fe3725e03bc586b7592",
+      "path": "resources/upstream/coingecko-skills"
+    },
+    {
+      "url": "https://github.com/cg-growth/content",
+      "commit": "9576a25af72dffc78302dfd032da3b9c4ee6d03f",
+      "path": "resources/upstream/cg-growth-content"
+    }
+  ],
+  "files": [
+    {
+      "path": "resources/builder-kit/.herenow/proxy.json",
+      "sha256": "6b3df958f0d2aa3fdb6dbffb544c97c687bd80a7cf343492ff3f41de65a01e43"
+    },
+    {
+      "path": "resources/builder-kit/KIT.md",
+      "sha256": "7833e1dc0568b863cc27a0f6215ef24471c6ebe5e5c0c29435f95a0d44d4c557"
+    },
+    {
+      "path": "resources/builder-kit/assets/CG-Symbol.svg",
+      "sha256": "e0e653be58c945641dd706af30a8cc47bb4731facbe608faec7d4b859133563c"
+    },
+    {
+      "path": "resources/builder-kit/assets/cg-api-x-superteam-on-dark.svg",
+      "sha256": "ee64d8fdd9176f8c0cb4f273e9cd035c248fc2ce89bdfc6d8839a66cd56db733"
+    },
+    {
+      "path": "resources/builder-kit/assets/claude.svg",
+      "sha256": "5119ef950a0d648b3fd62865791e73f07f32e18ddab84e4f21160f8c641c0f5f"
+    },
+    {
+      "path": "resources/builder-kit/assets/cursor.svg",
+      "sha256": "85694c61c9b77d7c84550071c8754026e00e0b6869c66cd8f7f5c1ab9066117b"
+    },
+    {
+      "path": "resources/builder-kit/assets/email/icon-docs.png",
+      "sha256": "af5437eb46fb4d7db7c18f8d84132a0dbff34ea801c4677761e798cc73317293"
+    },
+    {
+      "path": "resources/builder-kit/assets/email/icon-earn.png",
+      "sha256": "62838e5d0c4fbf683fbf9a82cc4a967840770eefbfa313716bc4f8ecb1ee21f5"
+    },
+    {
+      "path": "resources/builder-kit/assets/email/icon-telegram.png",
+      "sha256": "e946995c43dd861c5c9bf5fb193fd516845d4d732e00a7b9786b84d783755449"
+    },
+    {
+      "path": "resources/builder-kit/assets/email/key-email-header.png",
+      "sha256": "02f0154a4c0ce2c905d465e61359e57d8c81d4ae016fff8d5b8272376554fd35"
+    },
+    {
+      "path": "resources/builder-kit/assets/openai.svg",
+      "sha256": "5cfb761d9532e49cf26008a287df7a781647aa9cf6044b7c62f4f626fb74f850"
+    },
+    {
+      "path": "resources/builder-kit/assets/wall.json",
+      "sha256": "959aec3a1375f721076a0277f3ff56d44e7c2f5c52f86ec10d59639eb231824e"
+    },
+    {
+      "path": "resources/builder-kit/index.html",
+      "sha256": "5714d48a9af273f33a6e7226c8a6645c55cbbf37071cdd43328ce44d2e25bdc4"
+    },
+    {
+      "path": "resources/builder-kit/llms.txt",
+      "sha256": "7833e1dc0568b863cc27a0f6215ef24471c6ebe5e5c0c29435f95a0d44d4c557"
+    },
+    {
+      "path": "resources/builder-kit/recipes/consumer-wallet/README.md",
+      "sha256": "868d2d490bf3db5df81a36e6fd2ae96a3b7f33dd643185f06e126ce2345a6fbb"
+    },
+    {
+      "path": "resources/builder-kit/recipes/consumer-wallet/app.js",
+      "sha256": "6fbfc7ca887f35af3fe192083870b3e06a638e038f7b084834261511c9de3679"
+    },
+    {
+      "path": "resources/builder-kit/recipes/consumer-wallet/data/native-logos.json",
+      "sha256": "4985ddc7d5a48032201ee15d9d75371c5676b034822fbc3bf7df54c24b100926"
+    },
+    {
+      "path": "resources/builder-kit/recipes/consumer-wallet/data/presets.json",
+      "sha256": "7b1c379e2f6f9e335e948f4317ccfd16ff2b6f0cad76576ef545227ca21debd6"
+    },
+    {
+      "path": "resources/builder-kit/recipes/consumer-wallet/data/sample.json",
+      "sha256": "e26b513ae1f2e86b7397d5371142b9237c9cd42e55edd15e9a567a26e320d7f4"
+    },
+    {
+      "path": "resources/builder-kit/recipes/consumer-wallet/index.html",
+      "sha256": "e7afcd35824cc2dbcabdb221b921c1a803280a74bb29d20541a433e62e6f3b44"
+    },
+    {
+      "path": "resources/builder-kit/recipes/consumer-wallet/recipe.css",
+      "sha256": "40774574ef32adf958b1b36707abb802f17fa279dbf439cd8310624c74629325"
+    },
+    {
+      "path": "resources/builder-kit/recipes/consumer-wallet/wallet.js",
+      "sha256": "a2decfb0afe4df3d9c4c4fdf895cf6366af0309191b0e9c82ee5ad627390804e"
+    },
+    {
+      "path": "resources/builder-kit/recipes/consumer-wallet/xray.json",
+      "sha256": "cedcbc4f456889d16f5436e523670b5ec2a818c3bf3b260b60990f3358769fba"
+    },
+    {
+      "path": "resources/builder-kit/recipes/market-agent/README.md",
+      "sha256": "5a287c4c30b680ef3897b0a38dcee2e1ea79971e3b31a2da35cc758e79b67809"
+    },
+    {
+      "path": "resources/builder-kit/recipes/market-agent/app.js",
+      "sha256": "5d20d978a955b485d0d35f568498b271c91a71621d586d512f84fa8c2845d805"
+    },
+    {
+      "path": "resources/builder-kit/recipes/market-agent/data/run-market.json",
+      "sha256": "cac85f49dcefd1d13e857dd78322c9f1f23dca801b4cbefe96fdf6b4d318802d"
+    },
+    {
+      "path": "resources/builder-kit/recipes/market-agent/data/run-moved.json",
+      "sha256": "357eeb84d52b7a48a864efe3d4abf05c636bc11234b56e0183a20e57027d9185"
+    },
+    {
+      "path": "resources/builder-kit/recipes/market-agent/data/run-news.json",
+      "sha256": "525ed932db6b48d34b6f523bb87205060b543f776210d8d25f6cc5fecbfdfc75"
+    },
+    {
+      "path": "resources/builder-kit/recipes/market-agent/data/run-trending.json",
+      "sha256": "328773b1cb061a51dcd4beceb31a7aca536f83221fddbabf967f8f9d2bbfd0ce"
+    },
+    {
+      "path": "resources/builder-kit/recipes/market-agent/data/runs.json",
+      "sha256": "1a6c89662d8c30ef902a6084c5cf5e79d476930ff414f73070247399a1cd8f7f"
+    },
+    {
+      "path": "resources/builder-kit/recipes/market-agent/index.html",
+      "sha256": "be0f912ec0d096188d6891c2784d31c44663580444f8352f8f598306551a684d"
+    },
+    {
+      "path": "resources/builder-kit/recipes/market-agent/providers.js",
+      "sha256": "2c7ba1851c3ae3ec69f6fec63af4b2224d0eb7c2822157339ffe8be92cb68563"
+    },
+    {
+      "path": "resources/builder-kit/recipes/market-agent/recipe.css",
+      "sha256": "bbeb03d1cc827a8ff4f339ebf3b9dc4b7f078d24cd8ddf2a4fd1a101bf94c613"
+    },
+    {
+      "path": "resources/builder-kit/recipes/market-agent/runner/agent.js",
+      "sha256": "72b96acbdc87356d9d5aa7658098ec5b337276342fabd665314bbeddac79163d"
+    },
+    {
+      "path": "resources/builder-kit/recipes/market-agent/runner/package.json",
+      "sha256": "41d92734624620c9332913eeed3939b5ace18e97b34b1f3d13d1c87065c9b942"
+    },
+    {
+      "path": "resources/builder-kit/recipes/market-agent/runner/test-providers.mjs",
+      "sha256": "e82e065ed69babbb5616f75a6ac92bbdb28fd04f735bed4209873d3188cc73cd"
+    },
+    {
+      "path": "resources/builder-kit/recipes/market-agent/tools.js",
+      "sha256": "daf39f9dcce4d83d2738b6d558b02780a2a57afbca6710945ec3e5c76ec9855e"
+    },
+    {
+      "path": "resources/builder-kit/recipes/market-agent/viz.js",
+      "sha256": "b85f0184366d39427f2b50d43889d9e5dbc929c2ed70900465c6c37996370c79"
+    },
+    {
+      "path": "resources/builder-kit/recipes/market-agent/xray.json",
+      "sha256": "15323ad64eebe15b595c3d1f39c780fd1c51aec86d9f5723248dd4af10067a70"
+    },
+    {
+      "path": "resources/builder-kit/recipes/rwa-analytics/README.md",
+      "sha256": "c834fcf00cc6a5f43fe197930bd568eb765487e1629bfcf50e0c42fe3250ae14"
+    },
+    {
+      "path": "resources/builder-kit/recipes/rwa-analytics/app.js",
+      "sha256": "341500fa3b0fd6455b94c5e97c0912cd5d31e013e1a62d51d1e7bb1a1c74e3ad"
+    },
+    {
+      "path": "resources/builder-kit/recipes/rwa-analytics/calls.js",
+      "sha256": "dc56c586edacc6f62af7f4e8cac09df0dc2dd2e310d907f5bf0225a1bcf73dd4"
+    },
+    {
+      "path": "resources/builder-kit/recipes/rwa-analytics/data/build-sample.mjs",
+      "sha256": "c70beb8d133750643112d947d0d35f3f0b781f1fce4f2bc8d00b60c64d242111"
+    },
+    {
+      "path": "resources/builder-kit/recipes/rwa-analytics/data/logos-tables.json",
+      "sha256": "bb52887c589c2c4b5701b8c52209d09168966396d87ca666f687c6c3801d5a36"
+    },
+    {
+      "path": "resources/builder-kit/recipes/rwa-analytics/data/logos.json",
+      "sha256": "3b8bc4d5ba61a95db045d6d3fcf91f82d3d587a0076422fb3f062ba18aebdbe4"
+    },
+    {
+      "path": "resources/builder-kit/recipes/rwa-analytics/data/sample/circle-internet-group.json",
+      "sha256": "43008e880202e3bc94725c55dabe585afe38426684dde1599c9b93f5d6a7c237"
+    },
+    {
+      "path": "resources/builder-kit/recipes/rwa-analytics/data/sample/common.json",
+      "sha256": "fb8f1dcbcf5f09ac17aa2575218166658b392eecdd110d68150898ce835035ef"
+    },
+    {
+      "path": "resources/builder-kit/recipes/rwa-analytics/data/sample/gold.json",
+      "sha256": "d891e0273d4334ff98c564a3ece1f6d39db682719a1e550490d4e34fc02de1d5"
+    },
+    {
+      "path": "resources/builder-kit/recipes/rwa-analytics/data/sample/invesco-qqq-etf.json",
+      "sha256": "5065204e42f024a716a5d599b0afc0e5edae7fa3a223f57375a825715f78cb5e"
+    },
+    {
+      "path": "resources/builder-kit/recipes/rwa-analytics/data/sample/nvidia.json",
+      "sha256": "880dba25b5b85b7969b29fec6f6c60e46a85fc05ecc0390793972326136a1f7a"
+    },
+    {
+      "path": "resources/builder-kit/recipes/rwa-analytics/data/sample/spdr-s-p-500-etf-trust.json",
+      "sha256": "cfc4aceb5f392f9db6546b66680eb9e0fd7aef64b860605d28db7637b978a531"
+    },
+    {
+      "path": "resources/builder-kit/recipes/rwa-analytics/data/sample/tesla.json",
+      "sha256": "cc9fd3f4a90f5663f3d700955799699ebd4552e2ec41ffc6da38abd9381ec916"
+    },
+    {
+      "path": "resources/builder-kit/recipes/rwa-analytics/index.html",
+      "sha256": "2793af6639f6d5da2fd7bf5559bef04c67f6448f2db541dd40d208376f2bc26c"
+    },
+    {
+      "path": "resources/builder-kit/recipes/rwa-analytics/recipe.css",
+      "sha256": "4bf4b21a89dbf90564208f5964260b5717792f5250efc25b9d4b81def4949640"
+    },
+    {
+      "path": "resources/builder-kit/recipes/rwa-analytics/xray.json",
+      "sha256": "8950ef2c84edb27accbf2ba6a90d9d242cda0be86631db3719b5b43f8a0f225b"
+    },
+    {
+      "path": "resources/builder-kit/recipes/trading-screener/README.md",
+      "sha256": "d473683faa19625b75a91f8e4baa0f4462183bd152d13ffee50675eb639d3c48"
+    },
+    {
+      "path": "resources/builder-kit/recipes/trading-screener/app.js",
+      "sha256": "3bbfc4cbe6fb7507dbc730894ff70fbbb7c4661240a11ff86f2b4d21d276c209"
+    },
+    {
+      "path": "resources/builder-kit/recipes/trading-screener/config.json",
+      "sha256": "8b9ad56224fe4e3dd8550571ee093dcf806786460a58b2545820463be501795a"
+    },
+    {
+      "path": "resources/builder-kit/recipes/trading-screener/data/run.json",
+      "sha256": "e9c06a4eeb90fbafa3982eeef0825cd8ec13efd7248f63f2db7447a925055bfc"
+    },
+    {
+      "path": "resources/builder-kit/recipes/trading-screener/index.html",
+      "sha256": "b249187eb58e19d0e6b1dfb230c24ab6f9df373f65dcbd76fc743953615bcb5c"
+    },
+    {
+      "path": "resources/builder-kit/recipes/trading-screener/live/env.example",
+      "sha256": "14d170813a483be7d181fb9ed720c6e13e3fe0b4f8cc52bb6055274ba32f6798"
+    },
+    {
+      "path": "resources/builder-kit/recipes/trading-screener/live/run.js",
+      "sha256": "7a8fbe26a65c2798fec4384147e40c431fd5995c582be252408e168e74a4e68e"
+    },
+    {
+      "path": "resources/builder-kit/recipes/trading-screener/package.json",
+      "sha256": "32c999bd1d05d5e6c89b7d467d50cc29f0974f556b3e3f4633dddc818b0d7776"
+    },
+    {
+      "path": "resources/builder-kit/recipes/trading-screener/pipeline.js",
+      "sha256": "54d72d9258ba8319d20fdb3f86991cd74ce4816ead8916924a937cb2654ae54a"
+    },
+    {
+      "path": "resources/builder-kit/recipes/trading-screener/recipe.css",
+      "sha256": "34c034f0e585f64b77bfc5a35acba8be632a7b370daaa7c8fa564312c51906bf"
+    },
+    {
+      "path": "resources/builder-kit/recipes/trading-screener/score.js",
+      "sha256": "556fefd978fbd8ac970f6c5d662616d2e29eb1e8d43eea2a0ea9562dd9443287"
+    },
+    {
+      "path": "resources/builder-kit/recipes/trading-screener/xray.json",
+      "sha256": "aad5c078f6452003858633b84b30d4ef2d78974ceb72c94b258858ceed8f8f28"
+    },
+    {
+      "path": "resources/builder-kit/resources/index.html",
+      "sha256": "7b28ec16372d7496ac2f626098aa7cb19cc6241d0ff4dccf949e0d98a1517735"
+    },
+    {
+      "path": "resources/builder-kit/shared/ai-setup.js",
+      "sha256": "21b7f901c0e0538a6e0a3001dae0ff8aec1da69310970aaf76b7127a8965dde8"
+    },
+    {
+      "path": "resources/builder-kit/shared/cg.js",
+      "sha256": "e6317ad293ff94db013c92e5140e10d7abce30e0f866802d8b7aabd83df84de1"
+    },
+    {
+      "path": "resources/builder-kit/shared/hero-cubes.js",
+      "sha256": "77ab0d83ff3abf6d96a60f81af26654afe001f49d6dc3111ceaf71051d059e24"
+    },
+    {
+      "path": "resources/builder-kit/shared/kit.css",
+      "sha256": "aa2c8fbdef3c2760569c74085d417f8bd2e463985b76c7151da0188a30e867c5"
+    },
+    {
+      "path": "resources/builder-kit/shared/layout.js",
+      "sha256": "4d3d7fc2c71353996cf4b9564a54d7c9537990953a47735978663a8637941b8d"
+    },
+    {
+      "path": "resources/builder-kit/shared/long-tail.js",
+      "sha256": "0ce5237019f331a17cb7f4a9a8d0b29e37e4ab1a4c8a41adefd44750eac70d3f"
+    },
+    {
+      "path": "resources/builder-kit/shared/metrics.js",
+      "sha256": "3239322ad0599d75cbbea9051cbcefe5f1a5a86a55202510e51d0f7cb7c68687"
+    },
+    {
+      "path": "resources/builder-kit/shared/recipe-shell.js",
+      "sha256": "504565a4490bc011eb3e8c997a09b187f4a1f27a7aedc61f7a6b3c64f404b727"
+    },
+    {
+      "path": "resources/builder-kit/shared/recipes.js",
+      "sha256": "e132f0280fb7f44b915442641c803ddb5111f06efb8f6d744b277a6437472abd"
+    },
+    {
+      "path": "resources/builder-kit/shared/xray.css",
+      "sha256": "11b2d565fe458da49896603ef21275c7fe4ffbc04a4506eef61fd43dd631a3a3"
+    },
+    {
+      "path": "resources/builder-kit/shared/xray.js",
+      "sha256": "8aac06a2c8b8fa2a2e806bbaec2e3146d78847642513323b47c280d25a0539fb"
+    },
+    {
+      "path": "resources/builder-kit/start/index.html",
+      "sha256": "3604b403bb1feca905ce107ca0d3e1b8df3d6cdf256ad8138b296cdf03d5cb81"
+    },
+    {
+      "path": ".agents/skills/coingecko/.clawhubignore",
+      "sha256": "513853458c7b3db8795a48bf58202abbe3220c42cd732b031fcaaeed0d8fd004"
+    },
+    {
+      "path": ".agents/skills/coingecko/.github/workflows/publish.yml",
+      "sha256": "e064e323e5fca6714695acae3c551950db3c94316672dc12d1401241ebeae6fb"
+    },
+    {
+      "path": ".agents/skills/coingecko/.gitignore",
+      "sha256": "905996fec1869b3cc09b52b999915068ad683eb275e6a780376fa42773bf165f"
+    },
+    {
+      "path": ".agents/skills/coingecko/LICENSE",
+      "sha256": "56b8d0719c4804df9f9a0cec880c8fdd5f2289ee1adee9082723b77f67570740"
+    },
+    {
+      "path": ".agents/skills/coingecko/README.md",
+      "sha256": "3b2a101a7869146e548fe8016dd2b54a6e7c29f734e8db0df816e4043351a5df"
+    },
+    {
+      "path": ".agents/skills/coingecko/SKILL.md",
+      "sha256": "21fd596b734fbae91a934d287d3d58e86e796b5e5e685af2136b975cc12ea8ed"
+    },
+    {
+      "path": ".agents/skills/solana-dev/SKILL.md",
+      "sha256": "94e94e02dc9c1a138a5d637a7adf752a38c2a3c5159284428a68c5d9baf6ef27"
+    },
+    {
+      "path": ".agents/skills/solana-dev/references/anchor/migrating-v0.32-to-v1.md",
+      "sha256": "cb2e99f4c4e5105ec4f61a5eb224b24b19385c0c44a76b87b2a90b4ecb1a5898"
+    },
+    {
+      "path": ".agents/skills/solana-dev/references/common-errors.md",
+      "sha256": "2c1580363a1be9de74009426de77c025ebf0c198c4a97ed5e62f8f98a9971ebc"
+    },
+    {
+      "path": ".agents/skills/solana-dev/references/compatibility-matrix.md",
+      "sha256": "4a4b92b0d3d6ca50fd6b6278383c865c6b15f299ff92b277051d551da6014d7c"
+    },
+    {
+      "path": ".agents/skills/solana-dev/references/concepts.md",
+      "sha256": "f3f0cb5b1ddbb7ad8d2e398425377e25d01049a1078b9445de8a205fcb142293"
+    },
+    {
+      "path": ".agents/skills/solana-dev/references/confidential-transfers.md",
+      "sha256": "6e5d2200a38619b29bfa245ef41511c5d972268ae0481d357425b2b9ab44e8c0"
+    },
+    {
+      "path": ".agents/skills/solana-dev/references/frontend.md",
+      "sha256": "e78b27b408f1b13126f21e724dc2a2646c2173b8b110a7b4697845ab3d9e97fb"
+    },
+    {
+      "path": ".agents/skills/solana-dev/references/idl-codegen.md",
+      "sha256": "f4a784d33a99dd3fa2283433381aa9595e6a605ec80cc7e866e1b355bbfdca75"
+    },
+    {
+      "path": ".agents/skills/solana-dev/references/keychain.md",
+      "sha256": "a44770b38ca0901fcded74d0b2ff2ffc2883b47815810dafa947976118b45bdc"
+    },
+    {
+      "path": ".agents/skills/solana-dev/references/kit/accounts.md",
+      "sha256": "9d891a3a18ec45a6c23af279171085a16bca5b305faaf4963dcfb6b24eff7c78"
+    },
+    {
+      "path": ".agents/skills/solana-dev/references/kit/advanced.md",
+      "sha256": "abfcc5e3f99e78c3ce2c9efa8be73f1167c50f04b0b8634f8cdb965f232ef3f6"
+    },
+    {
+      "path": ".agents/skills/solana-dev/references/kit/codama.md",
+      "sha256": "95933c5b3dff3f3e504a4c898e08a2c58ce2d30334100a152e24575d539ec554"
+    },
+    {
+      "path": ".agents/skills/solana-dev/references/kit/codecs.md",
+      "sha256": "8c81a9d44098c63f4daf9d53ec5b4416c18365c4886cce1358a17ec4e5be26bf"
+    },
+    {
+      "path": ".agents/skills/solana-dev/references/kit/gotchas.md",
+      "sha256": "08d0f6c1ca659f82bb94a26828bc320ecaf06aadd9059676249c9bae1de8f749"
+    },
+    {
+      "path": ".agents/skills/solana-dev/references/kit/overview.md",
+      "sha256": "8c8606c40177ed59185c73ee4fe6f271ec4add5cb443e24e04dcfaef7db6fffa"
+    },
+    {
+      "path": ".agents/skills/solana-dev/references/kit/plugins.md",
+      "sha256": "6843d804aae9f090fcaa65a1f5de4ae3fb56e7d6972dee2b373f9d815dc66a53"
+    },
+    {
+      "path": ".agents/skills/solana-dev/references/kit/programs/compute-budget.md",
+      "sha256": "6f22ef3da11bb27b6da9b5d3b347332a7c47813c06090d4e191cd57d67987490"
+    },
+    {
+      "path": ".agents/skills/solana-dev/references/kit/programs/system.md",
+      "sha256": "4278964032923bcd9d882336376724e1845a9653692d3a2777bd0cad61f4f4f5"
+    },
+    {
+      "path": ".agents/skills/solana-dev/references/kit/programs/token-2022.md",
+      "sha256": "f166d5b4a661b041fad563c1b22c88233feca3bc317642173c26f04141f2aac7"
+    },
+    {
+      "path": ".agents/skills/solana-dev/references/kit/programs/token.md",
+      "sha256": "430ebbab11fe104fe3ea2af30dda69d915ccd1c45a566af9d7729f5c12220354"
+    },
+    {
+      "path": ".agents/skills/solana-dev/references/kit/react.md",
+      "sha256": "2ed0aeab5a8ae8b6f481367b25ab5dbe0ac498557a8ea3a62fdf8c7361d0b25a"
+    },
+    {
+      "path": ".agents/skills/solana-dev/references/kit-web3-interop.md",
+      "sha256": "cde1d110f7adc691a6b443f537964cbb76e87431facc9d7395e1b50a0d98af1b"
+    },
+    {
+      "path": ".agents/skills/solana-dev/references/kora.md",
+      "sha256": "59151bd4c9f1408b0c431fa7810da8d82d9baf58343817994473e0c90618be66"
+    },
+    {
+      "path": ".agents/skills/solana-dev/references/mosaic.md",
+      "sha256": "ce0e61f2a830e29b31d5efb7c2be370b5c6b9389f603195c0cfe1bfe15b0e290"
+    },
+    {
+      "path": ".agents/skills/solana-dev/references/payments.md",
+      "sha256": "42e0f3d016b2d5491daf97b0fd135d7172dd3af127507905634364d05ffa1259"
+    },
+    {
+      "path": ".agents/skills/solana-dev/references/programs/anchor.md",
+      "sha256": "38cd4dfdb916b31276e989d772139bf6adc2bf989424352ac456795a29ac0ef0"
+    },
+    {
+      "path": ".agents/skills/solana-dev/references/programs/design-patterns.md",
+      "sha256": "531307a685b514f1a6e91e76cf0e76d987dd78a6fd2aa3e0afe6e3c58298d2cb"
+    },
+    {
+      "path": ".agents/skills/solana-dev/references/programs/pinocchio.md",
+      "sha256": "326740d5fc3e5d11c0bbe0dfbae5509c73bb5762759094634453cf4b27c78289"
+    },
+    {
+      "path": ".agents/skills/solana-dev/references/resources.md",
+      "sha256": "6f0e357e7024ab4a11c36e0e0c49e70782ecb878a63ff06becd6e342aa52a5e3"
+    },
+    {
+      "path": ".agents/skills/solana-dev/references/rpc-quick-lookups.md",
+      "sha256": "3105da218591aab715289cee7f68cdf5b40d9fc5cc1a0516d9021ea4a952a99b"
+    },
+    {
+      "path": ".agents/skills/solana-dev/references/security.md",
+      "sha256": "0bbdc8bd6cdb43fcf498fe8935a5dcb2d06615f62ff06b3e454641797f9112a5"
+    },
+    {
+      "path": ".agents/skills/solana-dev/references/surfpool/cheatcodes.md",
+      "sha256": "c62dddb253a7840c05a8855c95a73386879b20ac1fcba7398547a3e804ecca45"
+    },
+    {
+      "path": ".agents/skills/solana-dev/references/surfpool/kit-plugin.md",
+      "sha256": "3f5788b256ab01bb482e6072388e3378d2ebe9e3a923b9c78d18991fecc95c1c"
+    },
+    {
+      "path": ".agents/skills/solana-dev/references/surfpool/overview.md",
+      "sha256": "5203356d91d3fc897eca8fefdd87a85d0135b9286251482663f1103f95efd526"
+    },
+    {
+      "path": ".agents/skills/solana-dev/references/testing.md",
+      "sha256": "e596a3dbe2b9d90d84a2141a53a7a024eb7e5206b1338590de9a5443edc2f7cd"
+    },
+    {
+      "path": ".agents/skills/solana-dev/references/tokens.md",
+      "sha256": "a08fb988d33d82712d0a383e2e1e366e83f7cd5f859e222f371092f7ec67b8bf"
+    },
+    {
+      "path": ".agents/skills/solana-dev/references/transactions-v1.md",
+      "sha256": "938747000c700564a15e4b547435095ab9dfd09d884cb241088af646b8d1740d"
+    }
+  ]
+}

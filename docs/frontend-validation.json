@@ -1,0 +1,46 @@
+{
+  "checks": [
+    "Demo assets explicitly labelled; no API prices fabricated",
+    "Search, discount and quality filters",
+    "Chart asset and time range selection",
+    "Asset drawer, quality reasons and explicitly synthetic evidence",
+    "Create local alert, threshold simulation, cooldown/rearm suppression",
+    "Demo alert persisted only in browser localStorage",
+    "Notification read state and alert deletion",
+    "CSV export carries synthetic mode label",
+    "Live API connection, empty live state, provider status, wallet extension guidance",
+    "Arabic RTL, 390px mobile layout, mobile navigation",
+    "Mock wallet signs real nonce; backend authentication succeeds; session disconnects without localStorage JWT"
+  ],
+  "javascript_errors": [],
+  "passed": true,
+  "embedded_company_marks": 6,
+  "responsive_widths_en_ar": [
+    320,
+    390,
+    768,
+    1512
+  ],
+  "standalone_sandbox": "render + six embedded logos + create alert; zero network requests",
+  "quiet_selection": "unchanged ticker border/shadow/background; no selected-row paint; keyboard focus retained",
+  "neutral_status": "no decorative status dots or colored quality pills",
+  "intermediate_table_widths": [
+    768,
+    1024,
+    1200
+  ],
+  "system_font": "Bundled Inter; Plex Arabic is a missing-glyph fallback only",
+  "framework": "Next.js App Router production standalone server",
+  "next_routes": [
+    "/",
+    "/watchlist",
+    "/alerts",
+    "/sources"
+  ],
+  "next_motion": "GSAP route/chart entry + Framer modal enter/exit verified; no document reload during navigation; state retained",
+  "reduced_motion": "390px layout, instant overlays and no GSAP page entrance verified",
+  "mini_charts": "four distinct 240-point demo charts; pointer, keyboard, touch and range changes pass; live charts draw only received observations",
+  "chart_math": "16 asset/range series checked against OHLC; final premium, geometry bounds and empty/flat data pass",
+  "flat_alert_composer": "no nested cards/chips/ruler slider; editable threshold, direction/cooldown selects, advanced rearm control; invalid values rejected; local save and Next route state verified",
+  "composer_responsive": "320, 390, 768 px in English and Arabic; no horizontal overflow"
+}

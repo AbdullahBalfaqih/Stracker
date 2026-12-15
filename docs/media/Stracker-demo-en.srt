@@ -1,0 +1,168 @@
+1
+00:00:00,000 --> 00:00:02,340
+A tokenized stock has a price.
+
+2
+00:00:02,600 --> 00:00:04,580
+But is that price a fair comparison?
+
+3
+00:00:04,960 --> 00:00:09,480
+A visible gap can look like an opportunity, while the reference is
+stale, liquidity is thin,
+
+4
+00:00:09,660 --> 00:00:11,580
+or the quotes were captured at different times.
+
+5
+00:00:11,780 --> 00:00:14,080
+The real problem is not finding a number.
+
+6
+00:00:14,360 --> 00:00:16,540
+It is knowing whether that number deserves your attention.
+
+7
+00:00:17,200 --> 00:00:21,740
+As traditional assets move onto blockchain networks, investors need
+more than another price
+
+8
+00:00:21,780 --> 00:00:24,800
+screen. They need context across two different markets.
+
+9
+00:00:25,080 --> 00:00:29,892
+Stracker is built for that intersection: Solana tokens on one side,
+independent dollar references
+
+10
+00:00:29,932 --> 00:00:35,380
+on the other. Its value is a quality checked comparison, not a
+promise of risk free arbitrage.
+
+11
+00:00:35,840 --> 00:00:39,360
+Here is the workflow, using clearly labeled synthetic demo data.
+
+12
+00:00:39,660 --> 00:00:44,320
+Select an asset, inspect its premium history, and compare the token
+price with the reference.
+
+13
+00:00:44,600 --> 00:00:47,860
+The smaller charts reveal historical values as the cursor moves.
+
+14
+00:00:48,260 --> 00:00:51,720
+Filter for discounts, or review assets whose comparisons are
+suppressed.
+
+15
+00:00:52,020 --> 00:00:56,120
+A stale reference or insufficient liquidity is not hidden behind a
+confident percentage.
+
+16
+00:00:56,160 --> 00:00:58,480
+Open the asset details to see why.
+
+17
+00:00:58,520 --> 00:01:01,000
+Then set an alert threshold and notification interval.
+
+18
+00:01:01,340 --> 00:01:02,820
+Demo alerts stay in this browser.
+
+19
+00:01:03,180 --> 00:01:08,460
+Run the simulation to see the event, without placing a trade or
+sending an external notification.
+
+20
+00:01:09,340 --> 00:01:12,040
+What role does the CoinGecko API play?
+
+21
+00:01:12,340 --> 00:01:15,600
+It connects asset identity to onchain market data.
+
+22
+00:01:15,780 --> 00:01:21,160
+The backend uses CoinGecko RWA data to check a token's relationship
+to the underlying asset,
+
+23
+00:01:21,200 --> 00:01:26,560
+and its onchain endpoints for Solana token prices, reserve liquidity,
+and last trade timestamps.
+
+24
+00:01:26,920 --> 00:01:29,080
+An independent equity reference is still required.
+
+25
+00:01:29,120 --> 00:01:32,560
+CoinGecko is not presented as that independent stock quote.
+
+26
+00:01:32,640 --> 00:01:36,600
+The Pro connection is verified; this walkthrough remains synthetic
+because the reference
+
+27
+00:01:36,640 --> 00:01:39,580
+feed and live asset registrations are not yet configured.
+
+28
+00:01:40,860 --> 00:01:42,100
+How does Stracker use Solana?
+
+29
+00:01:42,420 --> 00:01:47,820
+It monitors Solana based tokenized assets and checks mint accounts
+through RPC at finalized
+
+30
+00:01:47,860 --> 00:01:54,260
+commitment. Wallet access uses a signed challenge, verified with
+Ed25519, to scope private
+
+31
+00:01:54,300 --> 00:01:56,880
+alerts. It does not request spending permissions.
+
+32
+00:01:57,220 --> 00:02:01,560
+There is no deployed trading program, custody, or onchain transaction
+in this demo.
+
+33
+00:02:02,000 --> 00:02:05,440
+Solana provides the asset network and verifiable wallet identity.
+
+34
+00:02:06,360 --> 00:02:11,120
+The result is a focused decision workflow: compare, inspect, and
+monitor.
+
+35
+00:02:11,360 --> 00:02:17,020
+Freshness, timing, liquidity, and reviewed asset ratios determine
+whether a signal is eligible.
+
+36
+00:02:17,180 --> 00:02:21,440
+When the data fails, the system suppresses the comparison instead of
+inventing certainty.
+
+37
+00:02:21,480 --> 00:02:24,580
+Stracker. See the gap. Understand the evidence.
+
+38
+00:02:24,780 --> 00:02:26,660
+Decide what deserves a closer look.

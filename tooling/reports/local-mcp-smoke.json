@@ -1,0 +1,11 @@
+{
+  "checked_at": "2026-12-05T15:17:55.334Z",
+  "transport": "stdio",
+  "requested_mode": "docs_only",
+  "notice": "The upstream package still advertises execute despite the docs-only flag; not enabled by default in editor configs",
+  "api_credentials_used": false,
+  "tools": [
+    "execute",
+    "search_docs"
+  ]
+}

@@ -1,0 +1,45 @@
+.env
+.env.*
+!.env.example
+*.db
+*.db-shm
+*.db-wal
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.venv/
+*.egg-info/
+
+node_modules/
+resources/upstream/**/.git/
+tooling/*.log
+
+frontend/dist/
+frontend/*.tsbuildinfo
+frontend/.next/
+frontend/portable/
+
+# Generated frontend products
+frontend/portable/
+frontend-preview.html
+*.tsbuildinfo
+
+# Local design iterations and old capture outputs
+/design-reference/
+/screenshots/
+/video-production/
+
+# Downloaded reference trees (recreate with scripts; provenance is retained)
+/resources/builder-kit/
+/resources/docs/
+/resources/upstream/
+/.agents/
+
+# Editor-local state and tool logs
+.DS_Store
+*.log
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json

@@ -1,0 +1,56 @@
+[
+  {
+    "name": "nvidia",
+    "source": "https://assets.coingecko.com/rwas/images/3/standard/NVDA.png?1779774246",
+    "file": "frontend/src/brand-assets/nvidia.png",
+    "sha256": "c3632fe6379c0ca76189c132884f6515902d369037f4b4e2368512524e544bf2"
+  },
+  {
+    "name": "apple",
+    "source": "https://assets.coingecko.com/rwas/images/183/standard/open-uri20260428-58-n9xgpj.?1777362619",
+    "file": "frontend/src/brand-assets/apple.png",
+    "sha256": "973e961176a0ea1c527dc416cb9e3efa6c14da06f83c48138243c31f2ac610e7"
+  },
+  {
+    "name": "tesla",
+    "source": "https://images.financialmodelingprep.com/symbol/TSLA.png",
+    "file": "frontend/src/brand-assets/tesla.png",
+    "sha256": "4f1bd145f2ad8de3c83d973ab4c2a36e352fdd838bf3ba10e8b186f53509f8c0"
+  },
+  {
+    "name": "microsoft",
+    "source": "https://images.financialmodelingprep.com/symbol/MSFT.png",
+    "file": "frontend/src/brand-assets/microsoft.png",
+    "sha256": "5464732326598baca91f5aaa9b19ca9b8ced1655465a41a54f3424485be5e33a"
+  },
+  {
+    "name": "spy",
+    "source": "https://images.financialmodelingprep.com/symbol/SPY.png",
+    "file": "frontend/src/brand-assets/spy.png",
+    "sha256": "ed83f3c088d3df794c68fd4ed6fcc4d5daf240b906edd88251406479b1163ef4"
+  },
+  {
+    "name": "gld",
+    "source": "https://images.financialmodelingprep.com/symbol/GLD.png",
+    "file": "frontend/src/brand-assets/gld.png",
+    "sha256": "d58b0e4c4f2580bf2dccdb14aa5c7985527fbd59534a5f6a38def93528f3eb25"
+  },
+  {
+    "name": "coingecko",
+    "source": "https://superteam.fun/assets/hackathon/long-tail/coingecko-mark.svg",
+    "file": "frontend/src/brand-assets/coingecko.svg",
+    "sha256": "d4bfaff735718396a507abbf1d04bf589e1bd71005b8ad4ee01d7e2f77b6ff18"
+  },
+  {
+    "name": "solana",
+    "source": "https://assets.coingecko.com/asset_platforms/images/5/small/solana.png?1706606708",
+    "file": "frontend/src/brand-assets/solana.png",
+    "sha256": "5d10798042708844ea9ef22d6727d3bfd8edc0294f8e4e7e66c9bfd89eb1893f"
+  },
+  {
+    "name": "superteam",
+    "source": "https://superteam.fun/assets/hackathon/long-tail/superteam.svg",
+    "file": "frontend/src/brand-assets/superteam.svg",
+    "sha256": "b3fdd8fa3b33d371378c863cb2625625042d465272465368485603451172abbd"
+  }
+]

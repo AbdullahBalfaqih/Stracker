@@ -1,0 +1,13 @@
+# Project-scoped MCP servers. Trust this project in the client before loading.
+
+[mcp_servers."coingecko"]
+url = "https://mcp.api.coingecko.com/mcp"
+
+[mcp_servers."coingecko-pro"]
+url = "https://mcp.pro-api.coingecko.com/mcp"
+
+[mcp_servers."coingecko-docs"]
+url = "https://docs.coingecko.com/mcp"
+
+[mcp_servers."solana-mcp"]
+url = "https://mcp.solana.com/mcp"
